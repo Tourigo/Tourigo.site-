@@ -1,0 +1,6 @@
+{
+  "name": "Tourigo",
+  "description": "Premium travel and tour services agency specializing in flights, hotels, global tour packages, visa services, and Umrah packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
